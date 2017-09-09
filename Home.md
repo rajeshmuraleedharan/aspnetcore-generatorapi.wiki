@@ -14,6 +14,6 @@ run "dotnet publish"
 then “docker-compose up”
 Access 
 a.	http://localhost:8090 to access web api Web Api 
-[https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/webapi.PNG](https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/webapi.PNG)
+![https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/webapi.PNG](https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/webapi.PNG)
 b.	http://localhost:8025/# to access mailhog client mailhog
-[https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/mailhogclient.PNG](https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/mailhogclient.PNG)
+![https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/mailhogclient.PNG](https://github.com/rajeshmuraleedharan/aspnetcore-generatorapi/blob/master/mailhogclient.PNG)
